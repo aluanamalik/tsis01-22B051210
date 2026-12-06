@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06T17:29:10.158Z",
-  "base": "https://aluanamalik.infinityfreeapp.com/",
+  "date": "2026-12-06T17:59:17.312Z",
+  "base": "local src/ via node http server",
   "chrome": "/usr/bin/google-chrome",
   "results": [
     {
@@ -97,7 +97,7 @@
       "id": "A17",
       "name": "total size of src/ under 200 KB, no external requests",
       "result": "PASS",
-      "detail": "98.2 KB in 7 files"
+      "detail": "90.1 KB in 7 files"
     },
     {
       "id": "A18",
