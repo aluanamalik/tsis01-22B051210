@@ -46,7 +46,7 @@
       if (!isFill(it.when)) row.appendChild(el("div", "tl-when", it.when));
       var b = el("div");
       b.appendChild(el("h3", "", it.title));
-      if (!isFill(it.text)) b.appendChild(el("p", "", it.text));
+      if (it.text && !isFill(it.text)) b.appendChild(el("p", "", it.text));
       row.appendChild(b); edu.appendChild(row);
     });
 
