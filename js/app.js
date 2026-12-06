@@ -39,10 +39,14 @@
   function render(t) {
     var edu = document.getElementById("education-list"); edu.innerHTML = "";
     t.education.items.forEach(function (it) {
-      if (hasFill(it)) return; // hide unfilled school / major cards
+      // Hide a card only when its title is unfilled (the school card).
+      // Keep KBTU etc. and omit only the FILL: line (e.g. the major).
+      if (isFill(it.title)) return;
       var row = el("article", "tl-item reveal in");
-      row.appendChild(el("div", "tl-when", it.when));
-      var b = el("div"); b.appendChild(el("h3", "", it.title)); b.appendChild(el("p", "", it.text));
+      if (!isFill(it.when)) row.appendChild(el("div", "tl-when", it.when));
+      var b = el("div");
+      b.appendChild(el("h3", "", it.title));
+      if (!isFill(it.text)) b.appendChild(el("p", "", it.text));
       row.appendChild(b); edu.appendChild(row);
     });
 
