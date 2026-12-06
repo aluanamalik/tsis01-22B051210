@@ -4,6 +4,7 @@
 
 - Full name: Aluana Malik (Алуана Малик)
 - Student ID: 22B051210
+- Group: Tue, 16 - 19
 - GitHub: [aluanamalik](https://github.com/aluanamalik)
 - Course: Software Engineering, TSIS #01 "Vibe-Coded Personal Website", KBTU
 - Vibe-coding tool: Grok Bot (AI assistant)
