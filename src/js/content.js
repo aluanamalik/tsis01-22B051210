@@ -62,9 +62,9 @@ window.CONTENT = {
       interests: ["UI/UX дизайн", "Figma", "Деректер аналитикасы", "Деректер инженериясы", "Хип-хоп", "Афро биі", "Тоқу"],
       achievements: [
         "Skillbox-та UI/UX дизайн курсын аяқтадым",
-        "Behance және Dprofile-да дизайн портфолиосын жарияладым",
         "Face of Kazakhstan 2024 финалисі",
-        "JBRLA жарысында 1-орын"
+        "JBRLA жарысында 1-орын",
+        "Шығыс (араб) биі бойынша халықаралық байқауларда жүлделі орындар"
       ],
       extra: [
         "ҚБТУ командалық жобасы: Smart Campus Room Checker-де тест жазу және код ревью",
@@ -144,9 +144,9 @@ window.CONTENT = {
       interests: ["UI/UX дизайн", "Figma", "Аналитика данных", "Инженерия данных", "Хип-хоп", "Афро-танцы", "Вязание"],
       achievements: [
         "Окончила курс UI/UX дизайна в Skillbox",
-        "Опубликовала дизайн-портфолио на Behance и Dprofile",
         "Финалистка Face of Kazakhstan 2024",
-        "1 место на соревновании JBRLA"
+        "1 место на соревновании JBRLA",
+        "Призовые места на международных конкурсах по восточному (арабскому) танцу"
       ],
       extra: [
         "Командный проект КБТУ: тесты и код-ревью в Smart Campus Room Checker",
@@ -226,9 +226,9 @@ window.CONTENT = {
       interests: ["UI/UX design", "Figma", "Data analytics", "Data engineering", "Hip-hop", "Afro dance", "Knitting"],
       achievements: [
         "Completed the Skillbox UI/UX design course",
-        "Published a design portfolio on Behance and Dprofile",
         "Finalist, Face of Kazakhstan 2024",
-        "1st place, JBRLA competition"
+        "1st place, JBRLA competition",
+        "Prize-winning places at international oriental (Arabic) dance competitions"
       ],
       extra: [
         "KBTU team project: tests and code review in Smart Campus Room Checker",
