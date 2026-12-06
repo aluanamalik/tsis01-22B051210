@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T16:16:29.195Z",
+  "date": "2026-12-06T16:17:01.181Z",
   "base": "local src/ via node http server",
   "chrome": "/usr/bin/google-chrome",
   "results": [
@@ -85,7 +85,7 @@
       "id": "A14",
       "name": "external links use https and respond (status < 400)",
       "result": "FAIL",
-      "detail": "[{\"url\":\"https://www.behance.net/aluanamalik\",\"https\":true,\"status\":403},{\"url\":\"https://dprofile.ru/alulu\",\"https\":true,\"status\":200},{\"url\":\"https://github.com/Ikmatsamal/smart-campus-room-checker\",\"https\":true,\"status\":200},{\"url\":\"https://github.com/aluanamalik\",\"https\":true,\"status\":200}]"
+      "detail": "[{\"url\":\"https://www.behance.net/aluanamalik\",\"https\":true,\"status\":400,\"via\":\"chrome\"},{\"url\":\"https://dprofile.ru/alulu\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://github.com/Ikmatsamal/smart-campus-room-checker\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://github.com/aluanamalik\",\"https\":true,\"status\":200,\"via\":\"node fetch\"}]"
     },
     {
       "id": "A15",

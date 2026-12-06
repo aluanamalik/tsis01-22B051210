@@ -1,1 +1,36 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between Kazakh Russian and English on every main page,high,1
+FR-02,FR,,The chosen language is remembered between visits,medium,2
+FR-03,FR,,Home page shows a short introduction with name role and a clear language selector,high,1
+FR-04,FR,,Education section shows KBTU the major and the previous high school,high,1
+FR-05,FR,,Subjects section lists completed subjects with accurate descriptions and no grades,high,1
+FR-06,FR,,Activities section shows interests achievements and extracurricular activities,high,1
+FR-07,FR,,Projects section links to portfolio and repositories that are safe to publish,high,1
+FR-08,FR,,Plans section describes future study and career plans,medium,1
+FR-09,FR,,Contact section offers professional links only (GitHub Behance Dprofile) and a privacy statement,high,1
+FR-10,FR,,On small screens navigation is available through a menu button,high,2
+NFR-01,NFR,,Responsiveness: layout works from 375 px to 1440 px with no horizontal scrolling,high,1
+NFR-02,NFR,,Usability: any section is reachable in at most two clicks or taps from the top bar,medium,1
+NFR-03,NFR,,Accessibility: every image has alt text; keyboard users get a skip link and visible focus; reduced motion is respected,high,2
+NFR-04,NFR,,Privacy: no phone number home address grades documents or private photos are published,high,1
+NFR-05,NFR,,Security: all pages assets and links use HTTPS; no secrets in the repository; no forms or login,high,1
+NFR-06,NFR,,Performance: no frameworks or external fonts; total page weight under 200 KB,medium,2
+NFR-07,NFR,,Maintainability: all text in one content file (js/content.js) separate from HTML CSS and behaviour,medium,1
+US-01,US,FR-01,As a visitor I want to read the site in my language (Kazakh Russian or English),high,1
+US-02,US,FR-02,As a returning visitor I want the site to remember my language,medium,2
+US-03,US,FR-10,As a mobile visitor I want to read and navigate the site comfortably on my phone,high,2
+US-04,US,FR-04,As a recruiter I want to see where Aluana studies and what she studied,high,1
+US-05,US,FR-07,As a client I want to open her design portfolio and code projects,high,1
+US-06,US,FR-09,As a visitor I want to contact Aluana without her private data being exposed,high,1
+US-07,US,NFR-03,As a keyboard or screen-reader user I want to use the site without a mouse,medium,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then the page text, title and <html lang> are Russian",high,1
+AC-02,AC,US-01,"Given any language, When I select KK, Then the text is Kazakh with correct letters (ә ғ қ ң ө ұ ү і) and <html lang> is kk",high,1
+AC-03,AC,US-02,"Given I selected RU, When I reload the page, Then it opens in Russian",medium,2
+AC-04,AC,US-03,"Given a 375 px wide screen, When I open the page in any language, Then there is no horizontal scrolling",high,2
+AC-05,AC,US-03,"Given a 375 px wide screen, When I tap the menu button and choose a section, Then the menu opens, the page scrolls there and the menu closes",high,2
+AC-06,AC,US-04,"Given the home page, When I choose Education in the navigation, Then I see KBTU, the major and the previous high school",high,1
+AC-07,AC,US-05,"Given the Projects section, When I open a project card, Then it opens over HTTPS in a new tab without a broken link",high,1
+AC-08,AC,US-06,"Given the Contact section, When I look for a contact, Then I find only GitHub, Behance and Dprofile links and no phone, e-mail or address",high,1
+AC-09,AC,US-07,"Given a keyboard, When I press Tab on page load, Then the first focus is a skip-to-content link",medium,2
+AC-10,AC,US-07,"Given a screen reader, When it reaches an image, Then the image has meaningful alt text in the current language",medium,2
+AC-11,AC,US-06,"Given any language, When I open the Privacy section, Then a short privacy statement is shown in that language",high,1
