@@ -1,4 +1,4 @@
-Repository: https://github.com/
+Repository: https://github.com/aluanamalik/tsis01-22B051210
 Vibe platform project: https://
 
 Student: Aluana Malik, 22B051210

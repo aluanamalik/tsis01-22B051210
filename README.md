@@ -10,8 +10,8 @@
 
 ## Links
 
-- Website (HTTPS): FILL: https://<subdomain>/
-- Repository: FILL: https://github.com/aluanamalik/tsis01-22B051210
+- Website (HTTPS): https://aluanamalik.infinityfreeapp.com/
+- Repository: https://github.com/aluanamalik/tsis01-22B051210
 - Release tag: `v1.0`
 
 ## Scope

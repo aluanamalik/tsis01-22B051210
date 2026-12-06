@@ -1,15 +1,15 @@
 # Deployment and launch
 
-Status at the time of writing: **not deployed yet.** The fields below are filled after upload; nothing here is claimed before it happens.
+Status at the time of writing: the InfinityFree account and the public GitHub repository exist. The site files are not yet uploaded, so the public URL may still show a default or empty page. SHA of tag v1.0 and hosted-site screenshots are filled after upload.
 
 ## Hosting platforms (all must use HTTPS)
 
-- InfinityFree free hosting with a free InfinityFree subdomain, opened through `https://` (no paid domain).
-- GitHub (public repository) for source code: https://github.com/ — FILL: repository URL
+- InfinityFree free hosting with a free InfinityFree subdomain, opened through HTTPS (no paid domain): https://aluanamalik.infinityfreeapp.com/
+- GitHub (public repository) for source code: https://github.com/aluanamalik/tsis01-22B051210
 
 ## Public URL
 
-FILL: https://<subdomain>.<infinityfree-domain>/
+https://aluanamalik.infinityfreeapp.com/
 
 ## Release tag
 
