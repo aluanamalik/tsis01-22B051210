@@ -40,7 +40,7 @@ The structure of the brief became the backlog in `docs/01_requirements.md`: site
 
 ## Problems found
 - The assistant did not know my major, high school, hobbies, extra achievements or exact plans. It correctly did not invent them and asked for placeholders.
-- The brief says "Practice"-style deadlines are tight: real teacher checkpoints and manual tests with another person cannot happen before the build ends.
+- The deadline was the same evening, so real teacher checkpoints and manual tests with another person could not happen during the build.
 
 ## Changes made
 - Unknown facts became `FILL:` strings in one file (`src/js/content.js`).
