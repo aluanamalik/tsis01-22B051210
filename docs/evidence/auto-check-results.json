@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T16:29:58.819Z",
+  "date": "2026-12-06T17:07:51.765Z",
   "base": "local src/ via node http server",
   "chrome": "/usr/bin/google-chrome",
   "results": [
@@ -37,7 +37,7 @@
       "id": "A06",
       "name": "every <img> has non-empty alt",
       "result": "PASS",
-      "detail": "1 images, missing alt: 0"
+      "detail": "2 images, missing alt: 0"
     },
     {
       "id": "A07",
@@ -85,19 +85,19 @@
       "id": "A14",
       "name": "external links use https and respond (status < 400); bot-blocked hosts listed for manual check",
       "result": "PASS",
-      "detail": "{\"checked\":[{\"url\":\"https://dprofile.ru/alulu\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://github.com/Ikmatsamal/smart-campus-room-checker\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://github.com/aluanamalik\",\"https\":true,\"status\":200,\"via\":\"node fetch\"}],\"manualCheckNeeded\":[{\"url\":\"https://www.behance.net/aluanamalik\",\"https\":true,\"status\":400,\"via\":\"chrome\"}]}"
+      "detail": "{\"checked\":[{\"url\":\"https://dprofile.ru/alulu\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://github.com/Ikmatsamal/smart-campus-room-checker\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://github.com/aluanamalik\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://t.me/em_ulula\",\"https\":true,\"status\":200,\"via\":\"node fetch\"}],\"manualCheckNeeded\":[{\"url\":\"https://www.behance.net/aluanamalik\",\"https\":true,\"status\":400,\"via\":\"chrome\"}]}"
     },
     {
       "id": "A15",
       "name": "no unfilled FILL: placeholders left in content.js",
       "result": "FAIL",
-      "detail": "32 placeholder strings left"
+      "detail": "17 placeholder strings left"
     },
     {
       "id": "A17",
       "name": "total size of src/ under 200 KB, no external requests",
       "result": "PASS",
-      "detail": "48.5 KB in 6 files"
+      "detail": "100.8 KB in 7 files"
     },
     {
       "id": "A18",
