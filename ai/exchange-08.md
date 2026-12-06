@@ -40,4 +40,4 @@ See "Output used". Nothing was invented to close the high-school gap.
 
 ## Follow-up (same evening, 2026-12-06)
 
-The previous high school was later provided: Nazarbayev Intellectual School of Physics and Mathematics, Almaty (no years given, so none were invented). It was added as an education card after KBTU in all three languages. The earlier audit gap for "previous high school" is closed. Remaining honest gaps are only T-19–T-22 (pending manual checks) and teacher checkpoints that were not held.
+The previous high school was later provided: Nazarbayev Intellectual School of Physics and Mathematics, Almaty, 2017–2022. It was added as an education card after KBTU in all three languages. The earlier audit gap for "previous high school" is closed. Remaining honest gaps are only T-19–T-22 (pending manual checks) and teacher checkpoints that were not held.
