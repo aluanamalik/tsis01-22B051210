@@ -55,9 +55,6 @@ window.CONTENT = {
       items: [
         { tag: "Дерекқор", title: "Дерекқорлар", text: "Реляциялық кестелер, SQL сұраулары және дерекқор жобалау." },
         { tag: "Алгоритмдер", title: "Алгоритмдер және деректер құрылымдары", text: "Сұрыптау, ағаштар, графтар және алгоритм күрделілігі." },
-        { tag: "Тарих", title: "Қазақстан тарихы", text: "Қазақстанның ерте кезеңдерден бүгінгі күнге дейінгі тарихы." },
-        { tag: "Сәулет", title: "Компьютерлік жүйелер архитектурасы", text: "Компьютердің аппараттық құралдары мен жүйелік құрауыштарының құрылымы." },
-        { tag: "Статистика", title: "Статистика", text: "Деректерді жинау, талдау және түсіндіру." },
         { tag: "SE", title: "Software Engineering — Бағдарламалық жасақтаманы әзірлеу құралдары", text: "Бағдарламалық жасақтаманы құруға арналған құралдар мен әдістер." }
       ]
     },
@@ -140,9 +137,6 @@ window.CONTENT = {
       items: [
         { tag: "Данные", title: "Базы данных", text: "Реляционные таблицы, SQL-запросы и проектирование баз данных." },
         { tag: "Алгоритмы", title: "Алгоритмы и структуры данных", text: "Сортировки, деревья, графы и оценка сложности алгоритмов." },
-        { tag: "История", title: "История Казахстана", text: "История Казахстана от ранних периодов до современности." },
-        { tag: "Архитектура", title: "Архитектура компьютерных систем", text: "Устройство аппаратного обеспечения и компонентов компьютерных систем." },
-        { tag: "Статистика", title: "Статистика", text: "Сбор, анализ и интерпретация данных." },
         { tag: "SE", title: "Software Engineering — Инструментальные средства разработки программного обеспечения", text: "Инструменты и методы разработки программного обеспечения." }
       ]
     },
@@ -225,9 +219,6 @@ window.CONTENT = {
       items: [
         { tag: "Data", title: "Databases", text: "Relational tables, SQL queries and database design." },
         { tag: "Algorithms", title: "Algorithms and Data Structures", text: "Sorting, trees, graphs and algorithm complexity." },
-        { tag: "History", title: "History of Kazakhstan", text: "The history of Kazakhstan from earlier periods to the present." },
-        { tag: "Architecture", title: "Computer Systems Architecture", text: "How computer hardware and system components are organised." },
-        { tag: "Statistics", title: "Statistics", text: "Collecting, analysing and interpreting data." },
         { tag: "SE", title: "Software Engineering — Software Development Tools", text: "Tools and methods used to build software." }
       ]
     },
