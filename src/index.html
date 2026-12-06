@@ -8,7 +8,8 @@
   <meta name="theme-color" content="#E6EEF5">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/logo-lunify.png" type="image/png" sizes="256x256">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,7 +18,10 @@
   <div class="cursor-glow" aria-hidden="true"></div>
 
   <header class="topbar">
-    <a class="logo" href="#intro" aria-label="Aluana Malik — home"><span>a</span>m<i>.</i></a>
+    <a class="logo" href="#intro">
+      <img src="assets/logo-lunify.png" width="40" height="40" data-i18n-alt="ui.logoAlt" alt="Luna logo">
+      <span class="logo-word" data-i18n="ui.logoWord" aria-hidden="true">luna</span>
+    </a>
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="#education" data-i18n="nav.education">Education</a>
       <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
