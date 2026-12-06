@@ -64,7 +64,7 @@ window.CONTENT = {
       interestsTitle: "Қызығушылықтар",
       achievementsTitle: "Жетістіктер",
       extraTitle: "Сабақтан тыс",
-      interests: ["UI/UX дизайн", "Figma", "Деректер аналитикасы", "Деректер инженериясы", "FILL: хоббиіңіз", "FILL: тағы бір хобби"],
+      interests: ["UI/UX дизайн", "Figma", "Деректер аналитикасы", "Деректер инженериясы", "Хип-хоп", "Афро биі", "Тоқу"],
       achievements: [
         "Skillbox-та UI/UX дизайн курсын аяқтадым",
         "Behance және Dprofile-да дизайн портфолиосын жарияладым",
@@ -72,7 +72,7 @@ window.CONTENT = {
       ],
       extra: [
         "ҚБТУ командалық жобасы: Smart Campus Room Checker-де тест жазу және код ревью",
-        "FILL: клуб, волонтерлік немесе басқа сабақтан тыс іс"
+        "Садақ ату"
       ]
     },
     projects: {
@@ -148,7 +148,7 @@ window.CONTENT = {
       interestsTitle: "Интересы",
       achievementsTitle: "Достижения",
       extraTitle: "Вне учёбы",
-      interests: ["UI/UX дизайн", "Figma", "Аналитика данных", "Инженерия данных", "FILL: ваше хобби", "FILL: ещё одно хобби"],
+      interests: ["UI/UX дизайн", "Figma", "Аналитика данных", "Инженерия данных", "Хип-хоп", "Афро-танцы", "Вязание"],
       achievements: [
         "Окончила курс UI/UX дизайна в Skillbox",
         "Опубликовала дизайн-портфолио на Behance и Dprofile",
@@ -156,7 +156,7 @@ window.CONTENT = {
       ],
       extra: [
         "Командный проект КБТУ: тесты и код-ревью в Smart Campus Room Checker",
-        "FILL: клуб, волонтёрство или другая активность"
+        "Стрельба из лука"
       ]
     },
     projects: {
@@ -232,7 +232,7 @@ window.CONTENT = {
       interestsTitle: "Interests",
       achievementsTitle: "Achievements",
       extraTitle: "Extracurricular",
-      interests: ["UI/UX design", "Figma", "Data analytics", "Data engineering", "FILL: your hobby", "FILL: another hobby"],
+      interests: ["UI/UX design", "Figma", "Data analytics", "Data engineering", "Hip-hop", "Afro dance", "Knitting"],
       achievements: [
         "Completed the Skillbox UI/UX design course",
         "Published a design portfolio on Behance and Dprofile",
@@ -240,7 +240,7 @@ window.CONTENT = {
       ],
       extra: [
         "KBTU team project: tests and code review in Smart Campus Room Checker",
-        "FILL: a club, volunteering or other activity"
+        "Archery"
       ]
     },
     projects: {
