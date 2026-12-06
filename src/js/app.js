@@ -84,7 +84,7 @@
     });
 
     var cl = document.getElementById("contact-list"); cl.innerHTML = "";
-    ["github", "behance", "dprofile"].forEach(function (k) {
+    ["github", "behance", "dprofile", "telegram"].forEach(function (k) {
       var li = el("li"); var a = el("a", "", t.contact.labels[k] + " ↗");
       a.href = S.links[k]; a.target = "_blank"; a.rel = "noopener noreferrer me";
       li.appendChild(a); cl.appendChild(li);

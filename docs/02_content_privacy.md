@@ -9,14 +9,14 @@ All text is stored once per language in `src/js/content.js`; the three versions 
 | Page title and description | yes | yes | yes | Me (Aluana Malik) |
 | Navigation, buttons, skip link, menu label | yes | yes | yes | Me |
 | Introduction (name, role, city: Almaty) | yes | yes | yes | Me |
-| Education: KBTU, major, high school, Skillbox course | yes | yes | yes | Me |
+| Education: KBTU, major, high school, Skillbox course, Sulumodels modelling school (2023–2024) | yes | yes | yes | Me |
 | Completed subjects (4 items, no grades) | yes | yes | yes | Me |
 | Interests, achievements, extracurricular | yes | yes | yes | Me |
 | Projects: Behance, Dprofile, Smart Campus Room Checker, this site | yes | yes | yes | Me; team repo owned by Ikmat Samal |
 | Future plans | yes | yes | yes | Me |
-| Contact links and privacy statement | yes | yes | yes | Me |
+| Contact links (GitHub, Behance, Dprofile, Telegram @em_ulula) and privacy statement | yes | yes | yes | Me |
 | Hero illustration `src/assets/hero.svg` | alt in 3 languages | | | Drawn as SVG code for this project, owner: me |
-| Favicon `src/assets/favicon.svg` | — | — | — | Made for this project, owner: me |
+| Header logo and favicon `src/assets/logo-lunify.png`, `favicon-32.png` | alt in 3 languages | | | My Lunify Behance project, owner: me |
 
 There are no photographs, certificates, third-party icons or fonts. Fonts are the visitor's system fonts.
 
@@ -27,7 +27,7 @@ There are no photographs, certificates, third-party icons or fonts. Fonts are th
 | Full name, city (Almaty), university (KBTU) | Public | Needed to present me |
 | Major, high school name | Public | Required content; only names, no documents |
 | Skillbox UI/UX course, Figma skills | Public | Professional |
-| GitHub, Behance, Dprofile profiles | Public | Already public professional profiles |
+| GitHub, Behance, Dprofile profiles and Telegram @em_ulula | Public | Already public professional profiles; Telegram handle published by choice |
 | Student ID 22B051210 | Omitted from the site | Required only in the repository name and course files, not shown on the website |
 | E-mail address | Omitted | Contact goes through profiles to limit spam |
 | Phone number, home address | Private | Never published |
@@ -49,4 +49,4 @@ The site does not show photos or personal information of any other person. The t
 
 ## Contact method
 
-Contact is through public professional profiles only: GitHub (https://github.com/aluanamalik), Behance (https://www.behance.net/aluanamalik) and Dprofile (https://dprofile.ru/alulu). No phone or e-mail is exposed, and the site has no form, so no visitor data is collected.
+Contact is through public professional profiles only: GitHub (https://github.com/aluanamalik), Behance (https://www.behance.net/aluanamalik), Dprofile (https://dprofile.ru/alulu) and Telegram (https://t.me/em_ulula). No phone or e-mail is exposed, and the site has no form, so no visitor data is collected.

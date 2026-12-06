@@ -15,6 +15,7 @@ window.SITE = {
     github: "https://github.com/aluanamalik",
     behance: "https://www.behance.net/aluanamalik",
     dprofile: "https://dprofile.ru/alulu",
+    telegram: "https://t.me/em_ulula",
     teamRepo: "https://github.com/Ikmatsamal/smart-campus-room-checker"
   },
   defaultLang: "kk"
@@ -96,7 +97,7 @@ window.CONTENT = {
     contact: {
       title: "Байланыс",
       text: "Жоба, тағылымдама немесе бірлескен жұмыс туралы жазғыңыз келсе — кәсіби профильдерім арқылы хабарласыңыз.",
-      labels: { github: "GitHub", behance: "Behance", dprofile: "Dprofile" }
+      labels: { github: "GitHub", behance: "Behance", dprofile: "Dprofile", telegram: "Telegram" }
     },
     privacy: {
       title: "Құпиялылық",
@@ -179,7 +180,7 @@ window.CONTENT = {
     contact: {
       title: "Контакты",
       text: "Хотите обсудить проект, стажировку или совместную работу — напишите мне через профессиональные профили.",
-      labels: { github: "GitHub", behance: "Behance", dprofile: "Dprofile" }
+      labels: { github: "GitHub", behance: "Behance", dprofile: "Dprofile", telegram: "Telegram" }
     },
     privacy: {
       title: "Конфиденциальность",
@@ -262,7 +263,7 @@ window.CONTENT = {
     contact: {
       title: "Contact",
       text: "Want to talk about a project, an internship or working together? Reach me through my professional profiles.",
-      labels: { github: "GitHub", behance: "Behance", dprofile: "Dprofile" }
+      labels: { github: "GitHub", behance: "Behance", dprofile: "Dprofile", telegram: "Telegram" }
     },
     privacy: {
       title: "Privacy",
