@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aluana Malik — UI/UX designer and KBTU student</title>
   <meta name="description" content="Personal website of Aluana Malik: KBTU student, UI/UX designer, interested in data engineering.">
   <meta name="theme-color" content="#f5efe6">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -25,9 +27,9 @@
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="langs" role="group" aria-label="Language">
-      <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
-      <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
-      <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk" aria-label="Қазақша" aria-pressed="false">KK</button>
+      <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+      <button type="button" data-testid="lang-en" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
     </div>
     <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
       <span class="sr" data-i18n="ui.menu">Menu</span><span class="bars" aria-hidden="true"></span>

@@ -3,6 +3,7 @@
   "use strict";
   var LANGS = ["kk", "ru", "en"];
   var KEY = "am-lang";
+  document.documentElement.classList.remove("no-js");
   var C = window.CONTENT || {};
   var S = window.SITE || { links: {}, defaultLang: "kk" };
 
