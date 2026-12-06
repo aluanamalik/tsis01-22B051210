@@ -1,0 +1,22 @@
+%% Use-case diagram (Mermaid flowchart notation: actors on the left, use cases as rounded nodes)
+flowchart LR
+  V([Visitor]):::actor
+  R([Recruiter / client]):::actor
+  K([Keyboard / screen-reader user]):::actor
+  O([Owner: Aluana]):::actor
+  subgraph Site["Personal website (static)"]
+    UC1(Switch language kk / ru / en)
+    UC2(Read intro, education, subjects)
+    UC3(Browse activities and plans)
+    UC4(Open projects and portfolio)
+    UC5(Contact through GitHub / Behance / Dprofile)
+    UC6(Read privacy statement)
+    UC7(Navigate with mobile menu)
+    UC8(Skip to content with keyboard)
+    UC9(Edit content in content.js and deploy)
+  end
+  V --> UC1 & UC2 & UC3 & UC6 & UC7
+  R --> UC2 & UC4 & UC5
+  K --> UC8 & UC1
+  O --> UC9
+  classDef actor fill:#fffaf3,stroke:#1c1a22

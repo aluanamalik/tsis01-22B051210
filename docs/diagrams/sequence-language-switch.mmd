@@ -1,0 +1,21 @@
+sequenceDiagram
+  actor U as Visitor
+  participant B as Browser
+  participant A as app.js
+  participant C as content.js (CONTENT)
+  participant L as localStorage
+  U->>B: open index.html
+  B->>A: run script
+  A->>L: getItem("am-lang")
+  alt saved language exists
+    L-->>A: "ru"
+  else nothing saved
+    A->>B: read navigator.language (kk/ru/en) else default kk
+  end
+  A->>C: CONTENT[lang]
+  A->>B: set <html lang>, <title>, data-i18n texts, alt texts, render lists
+  U->>B: click data-testid="lang-en"
+  B->>A: click handler setLang("en")
+  A->>C: CONTENT.en
+  A->>B: update DOM, aria-pressed, fade animation
+  A->>L: setItem("am-lang", "en")

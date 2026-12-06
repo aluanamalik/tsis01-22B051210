@@ -1,0 +1,22 @@
+flowchart TB
+  subgraph Host["InfinityFree htdocs (HTTPS)"]
+    HTML["index.html<br/>semantic structure, data-section, data-testid, data-i18n keys"]
+    CSS["css/style.css<br/>design tokens, layout, animations, media queries"]
+    CONTENT["js/content.js<br/>SITE.links + CONTENT.kk / ru / en (all text)"]
+    APP["js/app.js<br/>i18n engine, list renderer, menu, reveal + scroll observers"]
+    SVG["assets/hero.svg, favicon.svg<br/>own artwork"]
+  end
+  LS[("Browser localStorage<br/>key am-lang")]
+  EXT["External profiles (HTTPS)<br/>GitHub, Behance, Dprofile"]
+  HTML --> CSS
+  HTML --> SVG
+  HTML --> CONTENT
+  HTML --> APP
+  APP -->|reads| CONTENT
+  APP -->|read / write| LS
+  APP -->|renders links to| EXT
+  subgraph Dev["Repository tooling (not uploaded)"]
+    CHECK["scripts/check_site.js<br/>puppeteer-core checks"]
+    BUILD["scripts/build_submission.sh<br/>PDF + PPTX builder"]
+  end
+  CHECK -->|tests| HTML
