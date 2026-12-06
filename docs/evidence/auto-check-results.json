@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T16:23:47.027Z",
+  "date": "2026-12-06T16:29:58.819Z",
   "base": "local src/ via node http server",
   "chrome": "/usr/bin/google-chrome",
   "results": [
@@ -97,7 +97,7 @@
       "id": "A17",
       "name": "total size of src/ under 200 KB, no external requests",
       "result": "PASS",
-      "detail": "47.8 KB in 6 files"
+      "detail": "48.5 KB in 6 files"
     },
     {
       "id": "A18",
