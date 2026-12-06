@@ -53,11 +53,12 @@ window.CONTENT = {
       title: "Өткен пәндер",
       intro: "Оқу портфолиомнан таңдалған пәндер — бағаларсыз, тек не үйренгенім.",
       items: [
-        /* VERIFY: keep only subjects you really completed / are taking */
-        { tag: "Қазір", title: "AI-Driven Software Engineering", text: "AI агенттерімен бағдарламалық жасақтама: талаптар, тесттер, код ревью және pull request." },
-        { tag: "Алгоритмдер", title: "Алгоритмдер және деректер құрылымдары", text: "Сұрыптау, ағаштар, графтар және алгоритм күрделілігін бағалау." },
-        { tag: "Деректер", title: "Дерекқорлар", text: "SQL сұраулары, кестелер жобалау, DataGrip-те зертханалық жұмыстар." },
-        { tag: "Дизайн", title: "UI/UX дизайн (Skillbox)", text: "Пайдаланушы зерттеуі, wireframe, прототиптеу және интерфейс жүйелері." }
+        { tag: "Дерекқор", title: "Дерекқорлар", text: "Реляциялық кестелер, SQL сұраулары және дерекқор жобалау." },
+        { tag: "Алгоритмдер", title: "Алгоритмдер және деректер құрылымдары", text: "Сұрыптау, ағаштар, графтар және алгоритм күрделілігі." },
+        { tag: "Тарих", title: "Қазақстан тарихы", text: "Қазақстанның ерте кезеңдерден бүгінгі күнге дейінгі тарихы." },
+        { tag: "Сәулет", title: "Компьютерлік жүйелер архитектурасы", text: "Компьютердің аппараттық құралдары мен жүйелік құрауыштарының құрылымы." },
+        { tag: "Статистика", title: "Статистика", text: "Деректерді жинау, талдау және түсіндіру." },
+        { tag: "SE", title: "Software Engineering — Бағдарламалық жасақтаманы әзірлеу құралдары", text: "Бағдарламалық жасақтаманы құруға арналған құралдар мен әдістер." }
       ]
     },
     activities: {
@@ -137,10 +138,12 @@ window.CONTENT = {
       title: "Пройденные предметы",
       intro: "Избранное из учебного портфолио — без оценок, только то, чему я научилась.",
       items: [
-        { tag: "Сейчас", title: "AI-Driven Software Engineering", text: "Разработка ПО с AI-агентами: требования, тесты, код-ревью и pull request." },
+        { tag: "Данные", title: "Базы данных", text: "Реляционные таблицы, SQL-запросы и проектирование баз данных." },
         { tag: "Алгоритмы", title: "Алгоритмы и структуры данных", text: "Сортировки, деревья, графы и оценка сложности алгоритмов." },
-        { tag: "Данные", title: "Базы данных", text: "SQL-запросы, проектирование таблиц, лабораторные в DataGrip." },
-        { tag: "Дизайн", title: "UI/UX дизайн (Skillbox)", text: "Исследование пользователей, wireframe, прототипирование и дизайн-системы." }
+        { tag: "История", title: "История Казахстана", text: "История Казахстана от ранних периодов до современности." },
+        { tag: "Архитектура", title: "Архитектура компьютерных систем", text: "Устройство аппаратного обеспечения и компонентов компьютерных систем." },
+        { tag: "Статистика", title: "Статистика", text: "Сбор, анализ и интерпретация данных." },
+        { tag: "SE", title: "Software Engineering — Инструментальные средства разработки программного обеспечения", text: "Инструменты и методы разработки программного обеспечения." }
       ]
     },
     activities: {
@@ -220,10 +223,12 @@ window.CONTENT = {
       title: "Completed subjects",
       intro: "Selected items from my learning portfolio — no grades, just what I learned.",
       items: [
-        { tag: "Now", title: "AI-Driven Software Engineering", text: "Building software with AI agents: requirements, tests, code review and pull requests." },
-        { tag: "Algorithms", title: "Algorithms and Data Structures", text: "Sorting, trees, graphs and estimating algorithm complexity." },
-        { tag: "Data", title: "Databases", text: "SQL queries, table design and lab work in DataGrip." },
-        { tag: "Design", title: "UI/UX design (Skillbox)", text: "User research, wireframes, prototyping and design systems." }
+        { tag: "Data", title: "Databases", text: "Relational tables, SQL queries and database design." },
+        { tag: "Algorithms", title: "Algorithms and Data Structures", text: "Sorting, trees, graphs and algorithm complexity." },
+        { tag: "History", title: "History of Kazakhstan", text: "The history of Kazakhstan from earlier periods to the present." },
+        { tag: "Architecture", title: "Computer Systems Architecture", text: "How computer hardware and system components are organised." },
+        { tag: "Statistics", title: "Statistics", text: "Collecting, analysing and interpreting data." },
+        { tag: "SE", title: "Software Engineering — Software Development Tools", text: "Tools and methods used to build software." }
       ]
     },
     activities: {
