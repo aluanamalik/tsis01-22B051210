@@ -88,10 +88,9 @@ window.CONTENT = {
     plans: {
       title: "Болашақ жоспарлар",
       items: [
-        { title: "ҚБТУ-ды бітіру", text: "Бакалавриатты аяқтап, дипломдық жобада дизайн мен деректерді біріктіру." },
-        { title: "Деректер инженериясы", text: "SQL, Python және деректер құбырларын тереңірек үйреніп, фриланста жобалар алу." },
-        { title: "Дизайн + деректер", text: "Түсінікті дашбордтар мен деректерге негізделген интерфейстер жасау." },
-        { title: "FILL: тағы бір жоспар", text: "FILL: мысалы, магистратура, тағылымдама немесе белгілі бір компания" }
+        { title: "ҚБТУ-ды бітіру", text: "Бакалавриатты аяқтау." },
+        { title: "Жапонияда тұру және жұмыс істеу", text: "Жапонияға қоныс аударып, сонда өмір сүру және жұмыс істеу." },
+        { title: "Билеу және сүйікті ісіммен айналысу", text: "Биді жалғастырып, өзім шынымен жақсы көретін іске уақыт бөлу." }
       ]
     },
     contact: {
@@ -172,10 +171,9 @@ window.CONTENT = {
     plans: {
       title: "Планы на будущее",
       items: [
-        { title: "Окончить КБТУ", text: "Завершить бакалавриат и объединить дизайн и данные в дипломном проекте." },
-        { title: "Инженерия данных", text: "Глубже изучить SQL, Python и пайплайны данных и брать проекты на фрилансе." },
-        { title: "Дизайн + данные", text: "Делать понятные дашборды и интерфейсы, основанные на данных." },
-        { title: "FILL: ещё один план", text: "FILL: например, магистратура, стажировка или конкретная компания" }
+        { title: "Окончить КБТУ", text: "Завершить бакалавриат." },
+        { title: "Жить и работать в Японии", text: "Переехать в Японию, жить там и строить карьеру." },
+        { title: "Танцевать и заниматься любимым делом", text: "Продолжать танцевать и уделять время тому, что я действительно люблю." }
       ]
     },
     contact: {
@@ -256,10 +254,9 @@ window.CONTENT = {
     plans: {
       title: "Future plans",
       items: [
-        { title: "Graduate from KBTU", text: "Finish my bachelor's degree and combine design and data in my diploma project." },
-        { title: "Data engineering", text: "Go deeper into SQL, Python and data pipelines and take freelance projects." },
-        { title: "Design + data", text: "Build clear dashboards and data-driven interfaces." },
-        { title: "FILL: one more plan", text: "FILL: e.g. a master's degree, an internship or a specific company" }
+        { title: "Graduate from KBTU", text: "Finish my bachelor's degree." },
+        { title: "Live and work in Japan", text: "Move to Japan, live there and build a career." },
+        { title: "Dance and do what I love", text: "Keep dancing and spend my time on the things that matter to me." }
       ]
     },
     contact: {
