@@ -2,12 +2,9 @@
  * ALL site text lives in this one file (kk / ru / en).
  * Presentation is in css/style.css, behaviour in js/app.js.
  *
- * HOW TO FILL: search this file for "FILL:" and replace the whole string
- * (including the word FILL:) with real text in all three languages.
- * Any string that still starts with "FILL:" is not shown on the page
- * (that list item or card is skipped). The automated check "no placeholders"
- * still fails until every FILL: string is replaced.
- * Lines marked "VERIFY" are sensible defaults; check they are true for you.
+ * HOW TO EDIT: all visible text is in CONTENT.kk, CONTENT.ru and CONTENT.en.
+ * Keep the same keys in all three languages. Lines marked VERIFY are
+ * sensible defaults; confirm they are true before the release tag.
  * Never add a phone number, home address, grades or documents here.
  */
 window.SITE = {
@@ -43,10 +40,9 @@ window.CONTENT = {
     education: {
       title: "Білім",
       items: [
-        { when: "2022 — қазір", /* VERIFY years */ title: "Қазақстан-Британ техникалық университеті (ҚБТУ)", text: "FILL: мамандығыңыз (мысалы, «Ақпараттық жүйелер»), факультет — SITE" },
+        { when: "2022 — қазір", /* VERIFY years */ title: "Қазақстан-Британ техникалық университеті (ҚБТУ)", text: "" },
         { when: "Курс", title: "Skillbox — UI/UX дизайн", text: "UI/UX дизайн курсын аяқтадым: зерттеу, прототип, Figma-да интерфейс жобалау." },
-        { when: "2023 — 2024", title: "Sulumodels модельдер мектебі", text: "Sulumodels модельдер мектебінде оқыдым." },
-        { when: "FILL: жылдар", title: "FILL: бұрынғы мектебіңіз (атауы, қаласы)", text: "FILL: мектеп туралы бір сөйлем (мысалы, бағыты немесе есте қалған нәрсе)" }
+        { when: "2023 — 2024", title: "Sulumodels модельдер мектебі", text: "Sulumodels модельдер мектебінде оқыдым." }
       ]
     },
     subjects: {
@@ -67,7 +63,8 @@ window.CONTENT = {
       achievements: [
         "Skillbox-та UI/UX дизайн курсын аяқтадым",
         "Behance және Dprofile-да дизайн портфолиосын жарияладым",
-        "FILL: тағы бір жетістік (олимпиада, хакатон, сертификат т.б. — құжатсыз)"
+        "Face of Kazakhstan 2024 финалисі",
+        "JBRLA жарысында 1-орын"
       ],
       extra: [
         "ҚБТУ командалық жобасы: Smart Campus Room Checker-де тест жазу және код ревью",
@@ -125,10 +122,9 @@ window.CONTENT = {
     education: {
       title: "Образование",
       items: [
-        { when: "2022 — сейчас", title: "Казахстанско-Британский технический университет (КБТУ)", text: "FILL: ваша специальность (например, «Информационные системы»), факультет — SITE" },
+        { when: "2022 — сейчас", title: "Казахстанско-Британский технический университет (КБТУ)", text: "" },
         { when: "Курс", title: "Skillbox — UI/UX дизайн", text: "Окончила курс UI/UX дизайна: исследования, прототипы, проектирование интерфейсов в Figma." },
-        { when: "2023 — 2024", title: "Школа моделей Sulumodels", text: "Училась в школе моделей Sulumodels." },
-        { when: "FILL: годы", title: "FILL: ваша школа (название, город)", text: "FILL: одно предложение о школе (профиль или что запомнилось)" }
+        { when: "2023 — 2024", title: "Школа моделей Sulumodels", text: "Училась в школе моделей Sulumodels." }
       ]
     },
     subjects: {
@@ -149,7 +145,8 @@ window.CONTENT = {
       achievements: [
         "Окончила курс UI/UX дизайна в Skillbox",
         "Опубликовала дизайн-портфолио на Behance и Dprofile",
-        "FILL: ещё одно достижение (олимпиада, хакатон, сертификат и т.п. — без документов)"
+        "Финалистка Face of Kazakhstan 2024",
+        "1 место на соревновании JBRLA"
       ],
       extra: [
         "Командный проект КБТУ: тесты и код-ревью в Smart Campus Room Checker",
@@ -207,10 +204,9 @@ window.CONTENT = {
     education: {
       title: "Education",
       items: [
-        { when: "2022 — now", title: "Kazakh-British Technical University (KBTU)", text: "FILL: your major (e.g. \"Information Systems\"), School — SITE" },
+        { when: "2022 — now", title: "Kazakh-British Technical University (KBTU)", text: "" },
         { when: "Course", title: "Skillbox — UI/UX design", text: "Completed a UI/UX design course: research, prototyping and interface design in Figma." },
-        { when: "2023 — 2024", title: "Sulumodels modelling school", text: "Studied at the Sulumodels modelling school." },
-        { when: "FILL: years", title: "FILL: your high school (name, city)", text: "FILL: one sentence about the school (profile or what you remember)" }
+        { when: "2023 — 2024", title: "Sulumodels modelling school", text: "Studied at the Sulumodels modelling school." }
       ]
     },
     subjects: {
@@ -231,7 +227,8 @@ window.CONTENT = {
       achievements: [
         "Completed the Skillbox UI/UX design course",
         "Published a design portfolio on Behance and Dprofile",
-        "FILL: another achievement (olympiad, hackathon, certificate etc. — no documents)"
+        "Finalist, Face of Kazakhstan 2024",
+        "1st place, JBRLA competition"
       ],
       extra: [
         "KBTU team project: tests and code review in Smart Campus Room Checker",
