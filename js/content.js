@@ -27,7 +27,7 @@ window.CONTENT = {
       title: "Алуана Малик — UI/UX дизайнер, ҚБТУ студенті",
       description: "Алуана Маликтің жеке сайты: ҚБТУ студенті, UI/UX дизайнер, деректер инженериясына қызығады."
     },
-    ui: { skip: "Мазмұнға өту", menu: "Мәзір", open: "Ашу" },
+    ui: { skip: "Мазмұнға өту", menu: "Мәзір", open: "Ашу", logoAlt: "Luna логотипі", logoWord: "luna" },
     nav: { education: "Білім", subjects: "Пәндер", activities: "Қызығушылықтар", projects: "Жобалар", plans: "Жоспарлар", contact: "Байланыс" },
     intro: {
       eyebrow: "ҚБТУ студенті · UI/UX дизайнер",
@@ -111,7 +111,7 @@ window.CONTENT = {
       title: "Алуана Малик — UI/UX дизайнер, студентка КБТУ",
       description: "Личный сайт Алуаны Малик: студентка КБТУ, UI/UX дизайнер, интересуется инженерией данных."
     },
-    ui: { skip: "Перейти к содержанию", menu: "Меню", open: "Открыть" },
+    ui: { skip: "Перейти к содержанию", menu: "Меню", open: "Открыть", logoAlt: "Логотип Luna", logoWord: "luna" },
     nav: { education: "Образование", subjects: "Предметы", activities: "Интересы", projects: "Проекты", plans: "Планы", contact: "Контакты" },
     intro: {
       eyebrow: "Студентка КБТУ · UI/UX дизайнер",
@@ -194,7 +194,7 @@ window.CONTENT = {
       title: "Aluana Malik — UI/UX designer and KBTU student",
       description: "Personal website of Aluana Malik: KBTU student, UI/UX designer, interested in data engineering."
     },
-    ui: { skip: "Skip to content", menu: "Menu", open: "Open" },
+    ui: { skip: "Skip to content", menu: "Menu", open: "Open", logoAlt: "Luna logo", logoWord: "luna" },
     nav: { education: "Education", subjects: "Subjects", activities: "Interests", projects: "Projects", plans: "Plans", contact: "Contact" },
     intro: {
       eyebrow: "KBTU student · UI/UX designer",
