@@ -61,7 +61,7 @@ window.CONTENT = {
       interestsTitle: "Қызығушылықтар",
       achievementsTitle: "Жетістіктер",
       extraTitle: "Сабақтан тыс",
-      interests: ["UI/UX дизайн", "Figma", "Деректер аналитикасы", "Деректер инженериясы", "Хип-хоп", "Афро биі", "Тоқу"],
+      interests: ["UI/UX дизайн", "Figma", "Деректер аналитикасы", "Деректер инженериясы", "Хип-хоп", "Афро биі", "Ілмекпен тоқу"],
       achievements: [
         "Skillbox-та UI/UX дизайн курсын аяқтадым",
         "Face of Kazakhstan 2024 финалисі",
@@ -145,7 +145,7 @@ window.CONTENT = {
       interestsTitle: "Интересы",
       achievementsTitle: "Достижения",
       extraTitle: "Вне учёбы",
-      interests: ["UI/UX дизайн", "Figma", "Аналитика данных", "Инженерия данных", "Хип-хоп", "Афро-танцы", "Вязание"],
+      interests: ["UI/UX дизайн", "Figma", "Аналитика данных", "Инженерия данных", "Хип-хоп", "Афро-танцы", "Вязание крючком"],
       achievements: [
         "Окончила курс UI/UX дизайна в Skillbox",
         "Финалистка Face of Kazakhstan 2024",
@@ -229,7 +229,7 @@ window.CONTENT = {
       interestsTitle: "Interests",
       achievementsTitle: "Achievements",
       extraTitle: "Extracurricular",
-      interests: ["UI/UX design", "Figma", "Data analytics", "Data engineering", "Hip-hop", "Afro dance", "Knitting"],
+      interests: ["UI/UX design", "Figma", "Data analytics", "Data engineering", "Hip-hop", "Afro dance", "Crocheting"],
       achievements: [
         "Completed the Skillbox UI/UX design course",
         "Finalist, Face of Kazakhstan 2024",
