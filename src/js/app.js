@@ -34,7 +34,7 @@
     return S.defaultLang || "kk";
   }
 
-  var colors = ["var(--lilac)", "var(--coral)", "var(--mint)", "var(--sun)"];
+  var colors = ["var(--lilac)", "var(--orchid)", "var(--mint)", "var(--sun)"];
 
   function render(t) {
     var edu = document.getElementById("education-list"); edu.innerHTML = "";
