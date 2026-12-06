@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06T17:09:02.532Z",
-  "base": "local src/ via node http server",
+  "date": "2026-12-06T17:13:36.068Z",
+  "base": "https://aluanamalik.infinityfreeapp.com/",
   "chrome": "/usr/bin/google-chrome",
   "results": [
     {
@@ -90,14 +90,14 @@
     {
       "id": "A15",
       "name": "no unfilled FILL: placeholders left in content.js",
-      "result": "FAIL",
-      "detail": "17 placeholder strings left"
+      "result": "PASS",
+      "detail": "0 placeholder strings left"
     },
     {
       "id": "A17",
       "name": "total size of src/ under 200 KB, no external requests",
       "result": "PASS",
-      "detail": "99.2 KB in 7 files"
+      "detail": "98.0 KB in 7 files"
     },
     {
       "id": "A18",

@@ -14,7 +14,7 @@ Script: `scripts/check_site.js` (Node 24, `puppeteer-core`, Google Chrome 156 he
 
 ## Manual user testing
 
-Not done yet. The course requires manual testing with at least one other person (T-21) and checks on the hosted site in all three languages on desktop and a real phone (T-18, T-20, T-22). These rows in tests.csv stay `PENDING` until they are really done; their results will be added with the date and the tester's first name (with permission).
+T-18 (hosted desktop, three languages) was carried out on 2026-12-06: the public HTTPS page was hard-reloaded and language switching was seen; a headless Chrome run against the live URL later the same day passed the automated checks (see 06_deployment.md). The owner confirmed that the hosted site opens on her phone. T-20 stays PENDING because use of the menu on a physical phone was not separately recorded, even though a 375 px check of the live URL passed. T-21 (another person) and T-22 (Firefox or Safari) have not been done.
 
 ## Defects and corrections
 
