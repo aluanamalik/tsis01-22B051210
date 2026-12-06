@@ -11,10 +11,17 @@
     return path.split(".").reduce(function (o, k) { return o && o[k] !== undefined ? o[k] : undefined; }, obj);
   }
   function isFill(s) { return typeof s === "string" && s.indexOf("FILL:") === 0; }
+  function hasFill(v) {
+    if (typeof v === "string") return isFill(v);
+    if (v && typeof v === "object") {
+      for (var k in v) if (Object.prototype.hasOwnProperty.call(v, k) && hasFill(v[k])) return true;
+    }
+    return false;
+  }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
-    if (text !== undefined) { e.textContent = text; if (isFill(text)) e.classList.add("fill"); }
+    if (text !== undefined) e.textContent = text;
     return e;
   }
   function safeStorage(fn) { try { return fn(); } catch (e) { return null; } }
@@ -32,6 +39,7 @@
   function render(t) {
     var edu = document.getElementById("education-list"); edu.innerHTML = "";
     t.education.items.forEach(function (it) {
+      if (hasFill(it)) return; // hide unfilled school / major cards
       var row = el("article", "tl-item reveal in");
       row.appendChild(el("div", "tl-when", it.when));
       var b = el("div"); b.appendChild(el("h3", "", it.title)); b.appendChild(el("p", "", it.text));
@@ -40,6 +48,7 @@
 
     var sub = document.getElementById("subjects-list"); sub.innerHTML = "";
     t.subjects.items.forEach(function (it, i) {
+      if (hasFill(it)) return;
       var c = el("article", "card reveal in"); c.style.setProperty("--c", colors[i % colors.length]);
       c.appendChild(el("span", "tag", it.tag)); c.appendChild(el("h3", "", it.title)); c.appendChild(el("p", "", it.text));
       sub.appendChild(c);
@@ -48,11 +57,12 @@
     [["interests-list", t.activities.interests], ["achievements-list", t.activities.achievements], ["activities-list", t.activities.extra]]
       .forEach(function (pair) {
         var ul = document.getElementById(pair[0]); ul.innerHTML = "";
-        pair[1].forEach(function (s) { ul.appendChild(el("li", "", s)); });
+        pair[1].forEach(function (s) { if (!isFill(s)) ul.appendChild(el("li", "", s)); });
       });
 
     var pr = document.getElementById("projects-list"); pr.innerHTML = "";
     t.projects.items.forEach(function (it, i) {
+      if (hasFill(it)) return;
       var a = el("a", "project reveal in");
       a.href = S.links[it.link]; a.target = "_blank"; a.rel = "noopener noreferrer";
       a.style.setProperty("--c", colors[(i + 1) % colors.length]);
@@ -63,6 +73,7 @@
 
     var pl = document.getElementById("plans-list"); pl.innerHTML = "";
     t.plans.items.forEach(function (it) {
+      if (hasFill(it)) return;
       var li = el("li", "reveal in"); var d = el("div");
       d.appendChild(el("strong", "", it.title)); d.appendChild(el("span", "", it.text));
       li.appendChild(d); pl.appendChild(li);
@@ -76,7 +87,7 @@
     });
 
     var mq = document.getElementById("marquee"); mq.innerHTML = "";
-    t.intro.marquee.concat(t.intro.marquee).forEach(function (w) { mq.appendChild(el("span", "", w)); });
+    t.intro.marquee.concat(t.intro.marquee).forEach(function (w) { if (!isFill(w)) mq.appendChild(el("span", "", w)); });
   }
 
   function setLang(lang, animate) {
@@ -87,7 +98,10 @@
     var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute("content", t.meta.description);
     document.querySelectorAll("[data-i18n]").forEach(function (n) {
       var v = get(t, n.getAttribute("data-i18n"));
-      if (typeof v === "string") { n.textContent = v; n.classList.toggle("fill", isFill(v)); }
+      if (typeof v === "string") {
+        if (isFill(v)) { n.textContent = ""; n.hidden = true; }
+        else { n.textContent = v; n.hidden = false; }
+      }
     });
     document.querySelectorAll("[data-i18n-alt]").forEach(function (n) {
       var v = get(t, n.getAttribute("data-i18n-alt")); if (v) n.alt = v;
