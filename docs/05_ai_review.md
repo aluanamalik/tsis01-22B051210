@@ -16,4 +16,6 @@ The AI tool was **Grok Bot**, an AI assistant working as an agent with a Linux w
 | R-06 | Add a contact form that sends e-mail | rejected | Would collect visitor data, need input validation and spam protection, and InfinityFree limits mail; the privacy requirement (NFR-04, US-06) is better met with profile links | `docs/02_content_privacy.md`, check A13 |
 | R-07 | Set the initial `<html lang>` to `kk` because Kazakh is the default language | rejected | The static fallback text in `index.html` (seen without JavaScript) is English, so `lang="en"` is correct for it; JavaScript sets the right language immediately on load | `src/index.html`, check A03 |
 
-Totals: 3 accepted, 1 corrected, 3 rejected. Every accepted or corrected item was verified by rerunning `scripts/check_site.js` (run 2: 17/18 passed; the only failure is unfilled personal placeholders, A15).
+| R-08 | Replace the completed-subjects block with a hobbies section | rejected | The assignment and the automated checker require a `data-section="subjects"` block with completed subjects. Hobbies belong in Interests; subjects stay, waiting for my confirmed list | my message of 2026-12-06 item 4, `src/js/content.js`, check A02, `ai/exchange-07.md` |
+
+Totals: 3 accepted, 1 corrected, 4 rejected. Every accepted or corrected item was verified by rerunning `scripts/check_site.js` (run 2: 17/18 passed; the only failure is unfilled personal placeholders, A15).
