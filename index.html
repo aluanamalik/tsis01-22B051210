@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aluana Malik — UI/UX designer and KBTU student</title>
+  <meta name="description" content="Personal website of Aluana Malik: KBTU student, UI/UX designer, interested in data engineering.">
+  <meta name="theme-color" content="#f5efe6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="logo" href="#intro" aria-label="Aluana Malik — home"><span>a</span>m<i>.</i></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="#education" data-i18n="nav.education">Education</a>
+      <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
+      <a href="#activities" data-i18n="nav.activities">Activities</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#plans" data-i18n="nav.plans">Plans</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+      <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+    </div>
+    <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr" data-i18n="ui.menu">Menu</span><span class="bars" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="intro" data-section="intro">
+      <div class="hero-text">
+        <p class="eyebrow reveal" data-i18n="intro.eyebrow">KBTU student · UI/UX designer</p>
+        <h1 class="reveal"><span data-i18n="intro.hello">Hi, I'm</span> <em data-i18n="intro.name">Aluana</em></h1>
+        <p class="lead reveal" data-i18n="intro.lead"></p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-dark" href="#projects" data-i18n="intro.ctaWork">See my work</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="intro.ctaContact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero-art reveal">
+        <img src="assets/hero.svg" width="420" height="420" data-i18n-alt="intro.imgAlt" alt="Abstract illustration: a design frame, a cursor and a data chart">
+      </figure>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+    </section>
+
+    <section id="education" data-section="education" class="block">
+      <header class="block-head reveal"><span class="num">01</span><h2 data-i18n="education.title">Education</h2></header>
+      <div class="timeline" id="education-list"></div>
+    </section>
+
+    <section id="subjects" data-section="subjects" class="block">
+      <header class="block-head reveal"><span class="num">02</span><h2 data-i18n="subjects.title">Completed subjects</h2></header>
+      <p class="block-intro reveal" data-i18n="subjects.intro"></p>
+      <div class="cards" id="subjects-list"></div>
+    </section>
+
+    <section id="activities" data-section="activities" class="block">
+      <header class="block-head reveal"><span class="num">03</span><h2 data-i18n="activities.title">Interests and activities</h2></header>
+      <div class="split">
+        <div class="reveal"><h3 data-i18n="activities.interestsTitle">Interests</h3><ul class="chips" id="interests-list"></ul></div>
+        <div class="reveal"><h3 data-i18n="activities.achievementsTitle">Achievements</h3><ul class="ticks" id="achievements-list"></ul></div>
+        <div class="reveal"><h3 data-i18n="activities.extraTitle">Extracurricular</h3><ul class="ticks" id="activities-list"></ul></div>
+      </div>
+    </section>
+
+    <section id="projects" data-section="projects" class="block">
+      <header class="block-head reveal"><span class="num">04</span><h2 data-i18n="projects.title">Projects</h2></header>
+      <div class="projects" id="projects-list"></div>
+    </section>
+
+    <section id="plans" data-section="plans" class="block">
+      <header class="block-head reveal"><span class="num">05</span><h2 data-i18n="plans.title">Future plans</h2></header>
+      <ol class="plans" id="plans-list"></ol>
+    </section>
+
+    <section id="contact" data-section="contact" class="block contact">
+      <header class="block-head reveal"><span class="num">06</span><h2 data-i18n="contact.title">Contact</h2></header>
+      <p class="big reveal" data-i18n="contact.text"></p>
+      <ul class="contact-links reveal" id="contact-list"></ul>
+    </section>
+
+    <section id="privacy" data-section="privacy" class="block privacy">
+      <header class="block-head reveal"><span class="num">07</span><h2 data-i18n="privacy.title">Privacy</h2></header>
+      <p class="reveal" data-i18n="privacy.text"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><span data-i18n="footer.made">Designed and built by Aluana Malik with an AI assistant</span> · <span id="year">2026</span></p>
+    <a href="#intro" data-i18n="footer.top">Back to top ↑</a>
+  </footer>
+
+  <noscript><p class="noscript">This site needs JavaScript for language switching. Бұл сайтқа JavaScript қажет. Для сайта нужен JavaScript.</p></noscript>
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
