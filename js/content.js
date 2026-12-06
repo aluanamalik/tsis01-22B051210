@@ -4,8 +4,9 @@
  *
  * HOW TO FILL: search this file for "FILL:" and replace the whole string
  * (including the word FILL:) with real text in all three languages.
- * Any string that still starts with "FILL:" is shown highlighted in yellow on
- * the page and makes the automated check "no placeholders" fail.
+ * Any string that still starts with "FILL:" is not shown on the page
+ * (that list item or card is skipped). The automated check "no placeholders"
+ * still fails until every FILL: string is replaced.
  * Lines marked "VERIFY" are sensible defaults; check they are true for you.
  * Never add a phone number, home address, grades or documents here.
  */
