@@ -40,10 +40,10 @@ window.CONTENT = {
     education: {
       title: "Білім",
       items: [
-        { when: "2022 — қазір", title: "Қазақстан-Британ техникалық университеті (ҚБТУ)", text: "Ақпараттық технологиялар және инженерия мектебі (SITE), «Ақпараттық жүйелер»." },
         { when: "2017 — 2022", title: "Алматы қаласындағы физика-математика бағытындағы Назарбаев Зияткерлік мектебі", text: "" },
-        { when: "Курс", title: "Skillbox — UI/UX дизайн", text: "UI/UX дизайн курсын аяқтадым: зерттеу, прототип, Figma-да интерфейс жобалау." },
-        { when: "2023 — 2024", title: "Sulumodels модельдер мектебі", text: "Sulumodels модельдер мектебінде оқыдым." }
+        { when: "2022 — қазір", title: "Қазақстан-Британ техникалық университеті (ҚБТУ)", text: "Ақпараттық технологиялар және инженерия мектебі (SITE), «Ақпараттық жүйелер»." },
+        { when: "2023 — 2024", title: "Sulumodels модельдер мектебі", text: "Sulumodels модельдер мектебінде оқыдым." },
+        { when: "Курс", title: "Skillbox — UI/UX дизайн", text: "UI/UX дизайн курсын аяқтадым: зерттеу, прототип, Figma-да интерфейс жобалау." }
       ]
     },
     subjects: {
@@ -123,10 +123,10 @@ window.CONTENT = {
     education: {
       title: "Образование",
       items: [
-        { when: "2022 — сейчас", title: "Казахстанско-Британский технический университет (КБТУ)", text: "Школа информационных технологий и инженерии (SITE), «Информационные системы»." },
         { when: "2017 — 2022", title: "Назарбаев Интеллектуальная школа физико-математического направления, Алматы", text: "" },
-        { when: "Курс", title: "Skillbox — UI/UX дизайн", text: "Окончила курс UI/UX дизайна: исследования, прототипы, проектирование интерфейсов в Figma." },
-        { when: "2023 — 2024", title: "Школа моделей Sulumodels", text: "Училась в школе моделей Sulumodels." }
+        { when: "2022 — сейчас", title: "Казахстанско-Британский технический университет (КБТУ)", text: "Школа информационных технологий и инженерии (SITE), «Информационные системы»." },
+        { when: "2023 — 2024", title: "Школа моделей Sulumodels", text: "Училась в школе моделей Sulumodels." },
+        { when: "Курс", title: "Skillbox — UI/UX дизайн", text: "Окончила курс UI/UX дизайна: исследования, прототипы, проектирование интерфейсов в Figma." }
       ]
     },
     subjects: {
@@ -206,10 +206,10 @@ window.CONTENT = {
     education: {
       title: "Education",
       items: [
-        { when: "2022 — now", title: "Kazakh-British Technical University (KBTU)", text: "School of Information Technology and Engineering (SITE), Information Systems." },
         { when: "2017 — 2022", title: "Nazarbayev Intellectual School of Physics and Mathematics, Almaty", text: "" },
-        { when: "Course", title: "Skillbox — UI/UX design", text: "Completed a UI/UX design course: research, prototyping and interface design in Figma." },
-        { when: "2023 — 2024", title: "Sulumodels modelling school", text: "Studied at the Sulumodels modelling school." }
+        { when: "2022 — now", title: "Kazakh-British Technical University (KBTU)", text: "School of Information Technology and Engineering (SITE), Information Systems." },
+        { when: "2023 — 2024", title: "Sulumodels modelling school", text: "Studied at the Sulumodels modelling school." },
+        { when: "Course", title: "Skillbox — UI/UX design", text: "Completed a UI/UX design course: research, prototyping and interface design in Figma." }
       ]
     },
     subjects: {
