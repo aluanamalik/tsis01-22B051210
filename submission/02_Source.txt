@@ -1,2 +1,6 @@
 Repository: https://github.com/
 Vibe platform project: https://
+
+Student: Aluana Malik, 22B051210
+Vibe-coding tool: Grok Bot (AI assistant; the work was done in an agent workspace, there is no public project page on a vibe-coding platform)
+Source in the repository: src/ (website), docs/ (T1-T8, requirements.csv, tests.csv, diagrams/ Mermaid sources, evidence/), ai/ (AI exchanges), LICENSES.md, README.md, AGENTS.md

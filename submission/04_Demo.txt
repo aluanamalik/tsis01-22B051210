@@ -2,3 +2,7 @@ URL: https://
 Commit: v1.0
 Test credentials: see submission form / not required
 Known limitations:
+- No login (not required): the site has no authentication and no private area.
+- Language switching needs JavaScript; without it the English fallback text is shown.
+- Free InfinityFree hosting may show a short security check page to new visitors.
+- Behance blocks automated link checks, so that link was verified manually.

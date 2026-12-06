@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
+  "student_id": "22B051210",
+  "full_name": "Aluana Malik",
   "group": "",
   "site_url": "https://",
   "repo_url": "https://github.com/",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Grok Bot",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,9 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Language switching needs JavaScript; without it the English fallback text is shown",
+    "Free InfinityFree hosting may show a short security check page to new visitors",
+    "Behance blocks automated link checks, so that link is verified manually"
+  ]
 }

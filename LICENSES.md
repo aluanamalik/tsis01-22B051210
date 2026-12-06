@@ -2,3 +2,13 @@
 
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
+| Website code `src/index.html`, `src/css/style.css`, `src/js/*.js` | Written for this project with the Grok Bot AI assistant, reviewed by me | Aluana Malik | All rights reserved (personal site) |
+| Hero illustration `src/assets/hero.svg` | Hand-written SVG made for this project | Aluana Malik | All rights reserved |
+| Favicon `src/assets/favicon.svg` | Hand-written SVG made for this project | Aluana Malik | All rights reserved |
+| Fonts | Visitor's system fonts (CSS font stacks); no font files shipped | — | — |
+| Photos, icons, third-party components in `src/` | None used | — | — |
+| `puppeteer-core` (dev tool, not uploaded) | https://github.com/puppeteer/puppeteer | Google | Apache-2.0 |
+| `marked` (dev tool, not uploaded) | https://github.com/markedjs/marked | marked contributors | MIT |
+| `@mermaid-js/mermaid-cli` (dev tool, not uploaded) | https://github.com/mermaid-js/mermaid-cli | Mermaid contributors | MIT |
+| `python-pptx` (dev tool, not uploaded) | https://github.com/scanny/python-pptx | Steve Canny | MIT |
+| Course template `tsis01-StudentID` | KBTU course materials | Course teacher | Used as required by the course |
