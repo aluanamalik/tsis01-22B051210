@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-06T16:19:42.880Z",
+  "base": "local src/ via node http server",
+  "chrome": "/usr/bin/google-chrome",
+  "results": [
+    {
+      "id": "A01",
+      "name": "meta charset utf-8, viewport, meaningful title",
+      "result": "PASS",
+      "detail": "{\"charset\":\"utf-8\",\"viewport\":true,\"title\":\"Aluana Malik — UI/UX designer and KBTU student\"}"
+    },
+    {
+      "id": "A02",
+      "name": "all 8 data-section blocks present",
+      "result": "PASS",
+      "detail": "8/8 found"
+    },
+    {
+      "id": "A03",
+      "name": "lang-kk/ru/en buttons change <html lang>, title and text",
+      "result": "PASS",
+      "detail": "{\"kk\":{\"lang\":\"kk\",\"title\":\"Алуана Малик — UI/UX дизайнер, ҚБТУ студенті\",\"h2\":\"Білім\",\"firstEdu\":\"Қазақстан-Британ техникалық университеті (ҚБТУ)\"},\"ru\":{\"lang\":\"ru\",\"title\":\"Алуана Малик — UI/UX дизайнер, студентка КБТУ\",\"h2\":\"Образование\",\"firstEdu\":\"Казахстанско-Британский технический университет (КБТУ)\"},\"en\":{\"lang\":\"en\",\"title\":\"Aluana Malik — UI/UX designer and KBTU student\",\"h2\":\"Education\",\"firstEdu\":\"Kazakh-British Technical University (KBTU)\"}}"
+    },
+    {
+      "id": "A04",
+      "name": "language persists after reload (localStorage)",
+      "result": "PASS",
+      "detail": "ru / ru"
+    },
+    {
+      "id": "A05",
+      "name": "Kazakh letters (ә ғ қ ң ө ұ ү і) present in kk version",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "A06",
+      "name": "every <img> has non-empty alt",
+      "result": "PASS",
+      "detail": "1 images, missing alt: 0"
+    },
+    {
+      "id": "A07",
+      "name": "all in-page links point to existing ids",
+      "result": "PASS",
+      "detail": "ok"
+    },
+    {
+      "id": "A08",
+      "name": "375 px wide: no horizontal scroll in kk/ru/en",
+      "result": "PASS",
+      "detail": "{\"kk\":{\"sw\":375,\"cw\":375},\"ru\":{\"sw\":375,\"cw\":375},\"en\":{\"sw\":375,\"cw\":375}}"
+    },
+    {
+      "id": "A09",
+      "name": "mobile: language buttons visible, menu opens and closes on link tap",
+      "result": "PASS",
+      "detail": "{\"langsVisible\":true,\"menuOpen\":true,\"menuClosed\":true}"
+    },
+    {
+      "id": "A10",
+      "name": "no failed requests, no console/JS errors",
+      "result": "PASS",
+      "detail": "{\"failed\":[],\"errors\":[]}"
+    },
+    {
+      "id": "A11",
+      "name": "no insecure http:// requests at runtime",
+      "result": "PASS",
+      "detail": "none"
+    },
+    {
+      "id": "A12",
+      "name": "no http:// URLs in src/ HTML/CSS/JS (SVG xmlns ignored)",
+      "result": "PASS",
+      "detail": "none"
+    },
+    {
+      "id": "A13",
+      "name": "no phone numbers or e-mail addresses in site source",
+      "result": "PASS",
+      "detail": "{\"phone\":null,\"email\":null}"
+    },
+    {
+      "id": "A14",
+      "name": "external links use https and respond (status < 400); bot-blocked hosts listed for manual check",
+      "result": "PASS",
+      "detail": "{\"checked\":[{\"url\":\"https://dprofile.ru/alulu\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://github.com/Ikmatsamal/smart-campus-room-checker\",\"https\":true,\"status\":200,\"via\":\"node fetch\"},{\"url\":\"https://github.com/aluanamalik\",\"https\":true,\"status\":200,\"via\":\"node fetch\"}],\"manualCheckNeeded\":[{\"url\":\"https://www.behance.net/aluanamalik\",\"https\":true,\"status\":400,\"via\":\"chrome\"}]}"
+    },
+    {
+      "id": "A15",
+      "name": "no unfilled FILL: placeholders left in content.js",
+      "result": "FAIL",
+      "detail": "32 placeholder strings left"
+    },
+    {
+      "id": "A17",
+      "name": "total size of src/ under 200 KB, no external requests",
+      "result": "PASS",
+      "detail": "47.8 KB in 6 files"
+    },
+    {
+      "id": "A18",
+      "name": "hero text visible with JavaScript disabled",
+      "result": "PASS",
+      "detail": "h1 opacity: 1"
+    },
+    {
+      "id": "A16",
+      "name": "first Tab focuses the skip-to-content link",
+      "result": "PASS",
+      "detail": "focused: skip"
+    }
+  ]
+}

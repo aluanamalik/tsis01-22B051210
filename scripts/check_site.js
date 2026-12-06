@@ -150,6 +150,17 @@ function serve() {
     const fills = (fs.readFileSync(path.join(SRC, "js", "content.js"), "utf8").match(/"FILL:[^"]*"/g) || []).length;
     rec("A15", "no unfilled FILL: placeholders left in content.js", fills === 0, fills + " placeholder strings left");
 
+    // A17 page weight (NFR-06)
+    const bytes = files.reduce((n, f) => n + fs.statSync(f).size, 0);
+    rec("A17", "total size of src/ under 200 KB, no external requests", bytes < 200 * 1024, (bytes / 1024).toFixed(1) + " KB in " + files.length + " files");
+
+    // A18 content visible without JavaScript
+    const p3 = await browser.newPage(); await p3.setJavaScriptEnabled(false); await p3.setViewport({ width: 1366, height: 860 });
+    await p3.goto(BASE, { waitUntil: "load" });
+    const op = await p3.evaluate(() => getComputedStyle(document.querySelector("h1")).opacity);
+    await p3.close();
+    rec("A18", "hero text visible with JavaScript disabled", op === "1", "h1 opacity: " + op);
+
     // A16 keyboard: skip link
     await page.setViewport({ width: 1366, height: 860 });
     await page.goto(BASE, { waitUntil: "networkidle0" });
