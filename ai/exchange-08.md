@@ -37,3 +37,7 @@ See "Output used". Nothing was invented to close the high-school gap.
 ## Verification sources
 
 `scripts/check_site.js` (18/18), visual preview of the recolored logo on the ice header, word count of `docs/07_reflection.md` (569), `docs/requirements.csv` and `docs/tests.csv` coverage.
+
+## Follow-up (same evening, 2026-12-06)
+
+The previous high school was later provided: Nazarbayev Intellectual School of Physics and Mathematics, Almaty (no years given, so none were invented). It was added as an education card after KBTU in all three languages. The earlier audit gap for "previous high school" is closed. Remaining honest gaps are only T-19–T-22 (pending manual checks) and teacher checkpoints that were not held.

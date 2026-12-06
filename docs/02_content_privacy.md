@@ -9,7 +9,7 @@ All text is stored once per language in `src/js/content.js`; the three versions 
 | Page title and description | yes | yes | yes | Me (Aluana Malik) |
 | Navigation, buttons, skip link, menu label | yes | yes | yes | Me |
 | Introduction (name, role, city: Almaty) | yes | yes | yes | Me |
-| Education: KBTU (SITE, Information Systems, 2022—now), Skillbox course, Sulumodels modelling school (2023–2024) | yes | yes | yes | Me |
+| Education: KBTU (SITE, Information Systems, 2022—now), Nazarbayev Intellectual School of Physics and Mathematics (Almaty; years not published), Skillbox course, Sulumodels modelling school (2023–2024) | yes | yes | yes | Me |
 | Completed subjects (4 items, no grades) | yes | yes | yes | Me |
 | Interests, achievements, extracurricular | yes | yes | yes | Me |
 | Projects: Behance, Dprofile, Smart Campus Room Checker, this site | yes | yes | yes | Me; team repo owned by Ikmat Samal |
@@ -26,7 +26,7 @@ There are no photographs, certificates, third-party icons or fonts. Fonts are th
 | --- | --- | --- |
 | Full name, city (Almaty), university (KBTU) | Public | Needed to present me |
 | Major (SITE, Information Systems) | Public | Required content |
-| High school name, city and years | Omitted until confirmed | Will be added when the name is confirmed; no invented school |
+| High school: Nazarbayev Intellectual School of Physics and Mathematics, Almaty | Public | Years not published (not provided; not invented) |
 | Skillbox UI/UX course, Figma skills | Public | Professional |
 | GitHub, Behance, Dprofile profiles and Telegram @em_ulula | Public | Already public professional profiles; Telegram handle published by choice |
 | Student ID 22B051210 | Omitted from the site | Required only in the repository name and course files, not shown on the website |
